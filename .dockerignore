@@ -1,0 +1,10 @@
+.git
+**/target/classes
+**/target/test-classes
+**/target/surefire-reports
+**/target/maven-status
+**/target/maven-archiver
+**/__pycache__
+**/.pytest_cache
+**/*.egg-info
+**/build
