@@ -1,0 +1,6 @@
+type: java-maven
+deps:
+  - pom.xml
+image: lijoharness/calculator-service
+dockerfile: calculator-service/Dockerfile
+context: calculator-service
