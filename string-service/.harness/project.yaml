@@ -1,0 +1,6 @@
+type: java-maven
+deps:
+  - pom.xml
+image: lijoharness/string-service
+dockerfile: string-service/Dockerfile
+context: string-service
