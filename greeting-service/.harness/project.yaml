@@ -1,0 +1,6 @@
+type: java-maven
+deps:
+  - pom.xml
+image: lijoharness/greeting-service
+dockerfile: greeting-service/Dockerfile
+context: greeting-service
