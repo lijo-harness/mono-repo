@@ -1,0 +1,6 @@
+type: python
+deps:
+  - shared/python-common
+image: lijoharness/python-user-service
+dockerfile: python-user-service/Dockerfile
+context: .
